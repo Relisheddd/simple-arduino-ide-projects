@@ -1,7 +1,5 @@
-//Ben Hersh
-//???
-//2026.6.6
-//Includes a potentiometer (10k) 16x M-M jumpers, LCD1602, Elegoo Mega, breadboard
+// Ten-second LCD countdown with piezo buzzer
+// Parts: potentiometer (10k), 16 jumper wires, LCD1602, Arduino Mega, breadboard
 
 #include "LiquidCrystal.h"
 #define Buzzer 4
@@ -10,7 +8,7 @@ LiquidCrystal lcd(7, 8, 9, 10, 11, 12);
 int time = 0;
 void setup(){
     lcd.begin(16,2);
-    lcd.print("This is a bomb!");
+    lcd.print("Countdown ready");
     pinMode(Buzzer, OUTPUT);
 }
 
@@ -27,7 +25,7 @@ void loop(){
     } else if(time == 10){
         lcd.clear();
         lcd.setCursor(0,0);
-        lcd.print("BOOM!");
+        lcd.print("Time is up!");
         tone(Buzzer, 1000);
         delay(3000);
         noTone(Buzzer);
