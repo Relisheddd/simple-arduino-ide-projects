@@ -1,5 +1,7 @@
 # Arduino Starter Projects
 
+> **Archived.** Kept as a record of early learning projects; no longer maintained.
+
 Two small Arduino Mega breadboard builds: an LCD countdown with a piezo buzzer, and a DHT11 temperature/humidity display with status LEDs. These are learning projects, not production-ready instruments.
 
 ## Projects
